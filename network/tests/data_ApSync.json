@@ -1,0 +1,197 @@
+{
+  "devices": [
+    {
+      "id": 1,
+      "dev_class": "Aruba LWAP",
+      "name": "lvs1-xx1",
+      "mgmt_ip": "1.1.1.1",
+      "status": "maintain",
+      "serial_number": "1111",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 1
+    },
+    {
+      "id": 2,
+      "dev_class": "Aruba LWAP",
+      "name": "lvs1-xx2",
+      "mgmt_ip": "2.2.2.2",
+      "status": "prod",
+      "serial_number": "2222",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 1
+    },
+    {
+      "id": 3,
+      "dev_class": "Aruba LWAP",
+      "name": "lvs1-xx4",
+      "mgmt_ip": "4.4.4.4",
+      "status": "prod",
+      "serial_number": "4444",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 1
+    },
+    {
+      "id": 4,
+      "dev_class": "Aruba LWAP",
+      "name": "lvs1-xx5",
+      "mgmt_ip": "5.5.5.5",
+      "status": "prod",
+      "serial_number": "6666",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 1
+    },
+    {
+      "id": 5,
+      "dev_class": "Aruba LWAP",
+      "name": "lvs1-xx6",
+      "mgmt_ip": "6.6.6.6",
+      "status": "prod",
+      "serial_number": "",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 1
+    },
+    {
+      "id": 6,
+      "dev_class": "Aruba LWAP",
+      "name": "pvg0-xx0",
+      "mgmt_ip": "7.7.7.7",
+      "status": "prod",
+      "serial_number": "7777",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 2
+    },
+    {
+      "id": 7,
+      "dev_class": "Aruba LWAP",
+      "name": "pvg0-xx0",
+      "mgmt_ip": "8.8.8.8",
+      "status": "decom",
+      "serial_number": "8888",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 2
+    },
+    {
+      "id": 8,
+      "dev_class": "Aruba LWAP",
+      "name": "pvg0-aaa",
+      "mgmt_ip": "9.9.9.9",
+      "status": "Decom",
+      "serial_number": "9999",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 2
+    },
+    {
+      "id": 9,
+      "dev_class": "Aruba LWAP",
+      "name": "pvg0-bbb",
+      "mgmt_ip": "9.9.9.9",
+      "status": "Dispose",
+      "serial_number": "9999",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 2
+    },
+    {
+      "id": 10,
+      "dev_class": "Aruba LWAP",
+      "name": "pvg0-ccc",
+      "mgmt_ip": "10.10.10.10",
+      "status": "decom",
+      "serial_number": "10101010",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 2
+    },
+    {
+      "id": 11,
+      "dev_class": "Aruba LWAP",
+      "name": "pvg0-ddd",
+      "mgmt_ip": "11.11.11.11",
+      "status": "prod",
+      "serial_number": "11111111",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 2
+    },
+    {
+      "id": 12,
+      "dev_class": "Aruba LWAP",
+      "name": "pvg0-eee",
+      "mgmt_ip": "12.12.12.12",
+      "status": "prod",
+      "serial_number": "12121212",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 2
+    },
+    {
+      "id": 13,
+      "dev_class": "Aruba LWAP",
+      "name": "pvg0-fff",
+      "mgmt_ip": "13.13.13.13",
+      "status": "prod",
+      "serial_number": "13131313",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 2
+    },
+    {
+      "id": 14,
+      "dev_class": "Aruba LWAP",
+      "name": "pvg0-ggg",
+      "mgmt_ip": "14.14.14.14",
+      "status": "prod",
+      "serial_number": "14141414",
+      "firmware_version": "version_1",
+      "device_model_id": 1,
+      "location_id": 2
+    }
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "region": "AMER",
+      "city": "Las Vegas",
+      "network_code": "lvs1",
+      "longitude": 1.11,
+      "latitude": 0.11
+    },
+    {
+      "id": 2,
+      "region": "APAC",
+      "city": "Bei Jing",
+      "network_code": "pvg0",
+      "longitude": 1.11,
+      "latitude": 0.11
+    }
+  ],
+  "device_models": [
+    {
+      "id": 1,
+      "pid": "m",
+      "eol": "2020-11-11",
+      "eos": "2020-11-11",
+      "eovs": "2020-11-11",
+      "eosw": "2020-11-11",
+      "type": "device"
+    },
+    {
+      "id": 2,
+      "pid": "m1",
+      "eol": "2020-11-11",
+      "eos": "2020-11-11",
+      "eovs": "2020-11-11",
+      "eosw": "2020-11-11",
+      "type": "device"
+    }
+  ],
+  "response_body": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>\n<amp:amp_ap_list version=\"1\" xmlns:amp=\"http://www.airwave.com\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.airwave.com amp_ap_list.xsd\">\n    <ap id=\"3011\">\n        <controller_id>3519</controller_id>\n        <device_category>thin_ap</device_category>\n        <firmware>8.6.0.8</firmware>\n        <folder id=\"117\">DBL-Ireland</folder>\n        <fqdn>dbl1-1-01.corp.ebay.com</fqdn>\n        <group id=\"1\">Wireless</group>\n        <is_remote_ap>false</is_remote_ap>\n        <is_up>true</is_up>\n        <lan_ip>10.238.15.199</lan_ip>\n        <lan_mac>44:48:C1:C4:AF:0C</lan_mac>\n        <last_contacted>1618821077</last_contacted>\n        <last_reboot>1616576211</last_reboot>\n        <mesh_mode>0</mesh_mode>\n        <mfgr>Aruba</mfgr>\n        <model id=\"464\">AP 225</model>\n        <monitor_only>true</monitor_only>\n        <name>dbl1-1-01</name>\n        <operating_mode>ap</operating_mode>\n        <planned_maintenance_mode>false</planned_maintenance_mode>\n        <radio index=\"1\">\n            <antenna></antenna>\n            <antenna_gain></antenna_gain>\n            <antenna_type>internal</antenna_type>\n            <channel>6</channel>\n            <display_channel>6</display_channel>\n            <display_enabled>true</display_enabled>\n            <display_transmit_power>7 dBm</display_transmit_power>\n            <enabled>true</enabled>\n            <operational_mode>n</operational_mode>\n            <radio_interface>2</radio_interface>\n            <radio_mac>44:48:C1:CA:F0:C0</radio_mac>\n            <radio_role>ap</radio_role>\n            <radio_type>bgn</radio_type>\n            <transmit_power>9 dBm</transmit_power>\n        </radio>\n        <radio index=\"2\">\n            <antenna></antenna>\n            <antenna_gain></antenna_gain>\n            <antenna_type>internal</antenna_type>\n            <channel>108</channel>\n            <display_channel>157</display_channel>\n            <display_enabled>true</display_enabled>\n            <display_transmit_power>14 dBm</display_transmit_power>\n            <enabled>true</enabled>\n            <operational_mode>ac</operational_mode>\n            <radio_interface>1</radio_interface>\n            <radio_mac>44:48:C1:CA:F0:D0</radio_mac>\n            <radio_role>ap</radio_role>\n            <radio_type>ac</radio_type>\n            <transmit_power>15 dBm</transmit_power>\n        </radio>\n        <reboot_count>15</reboot_count>\n        <serial_number>CND2HMV3M7</serial_number>\n        <snmp_uptime>2245114</snmp_uptime>\n        <ssid>eBayCorp, eBayGuest</ssid>\n        <syscontact></syscontact>\n        <syslocation></syslocation>\n        <upstream_device_id></upstream_device_id>\n        <upstream_port_index></upstream_port_index>\n    </ap> \n</amp:amp_ap_list>"
+}

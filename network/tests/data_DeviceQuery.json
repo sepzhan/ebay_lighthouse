@@ -1,0 +1,151 @@
+{
+  "devices": [
+    {
+      "id": 1,
+      "dev_class": "Cisco",
+      "name": "host0",
+      "mgmt_ip": "1.1.1.1",
+      "status": "pre_prod",
+      "serial_number": "1111",
+      "firmware_version": "version_1",
+      "cr_number": "xxx1",
+      "location_id": 1,
+      "device_model_id": 2
+    },
+    {
+      "id": 2,
+      "dev_class": "Arista Switch",
+      "name": "host2",
+      "mgmt_ip": "2.2.2.2",
+      "status": "prod",
+      "serial_number": "2222",
+      "firmware_version": "version_2",
+      "cr_number": "xxx2",
+      "location_id": 2,
+      "device_model_id": 2
+    },
+    {
+      "id": 3,
+      "dev_class": "Arista Switch",
+      "name": "host3",
+      "mgmt_ip": "3.3.3.3",
+      "status": "prod",
+      "serial_number": "3333",
+      "firmware_version": "version_2",
+      "cr_number": "xxx3",
+      "location_id": 2,
+      "device_model_id": 2
+    },
+    {
+      "id": 4,
+      "dev_class": "Arista Switch",
+      "name": "host4",
+      "mgmt_ip": "4.4.4.4",
+      "status": "maintain",
+      "serial_number": "4444",
+      "firmware_version": "version_2",
+      "cr_number": "xxx4",
+      "location_id": 2,
+      "device_model_id": 2
+    },
+    {
+      "id": 5,
+      "dev_class": "Arista Switch",
+      "name": "host5",
+      "mgmt_ip": "5.5.5.5",
+      "status": "prod",
+      "serial_number": "5555",
+      "firmware_version": "version_2",
+      "cr_number": "xxx5",
+      "location_id": 2,
+      "device_model_id": 2
+    }
+  ,
+    {
+      "id": 6,
+      "dev_class": "Arista Switch",
+      "name": "host6",
+      "mgmt_ip": "6.6.6.6",
+      "status": "prod",
+      "serial_number": "6666",
+      "firmware_version": "version_2",
+      "cr_number": "xxx6",
+      "location_id": 2,
+      "device_model_id": 2
+    }
+
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "region": "EMEA",
+      "city": "DC",
+      "network_code": "network_code_1",
+      "longitude": 1.11,
+      "latitude": 0.11
+    },
+    {
+      "id": 2,
+      "region": "EMEA",
+      "city": "DC",
+      "network_code": "network_code_2",
+      "longitude": 2.22,
+      "latitude": 0.22
+    }
+  ],
+  "modules": [
+    {
+      "id": 1,
+      "name": "module0",
+      "serial_number": "xxx",
+      "model_id": 1,
+      "status": "pre_prod"
+    },
+    {
+      "id": 2,
+      "name": "module1",
+      "serial_number": "***",
+      "model_id": 1,
+      "status": "pre_prod"
+    }
+  ],
+  "airewave_devices": [
+      {
+        "id": 1,
+        "dev_class": "Aruba LWAP",
+        "name": "host0",
+        "mgmt_ip": "1.1.1.1",
+        "status": "maintain",
+        "serial_number": "1111",
+        "firmware_version": "version_1",
+        "cr_number": "xxx1",
+        "location_id": 1,
+        "device_model_id": 2
+      },
+    {
+      "id": 2,
+      "dev_class": "Aruba WLC",
+      "name": "host1",
+      "mgmt_ip": "2.2.2.2",
+      "status": "prod",
+      "serial_number": "2222",
+      "firmware_version": "version_2",
+      "cr_number": "xxx2",
+      "location_id": 1,
+      "device_model_id": 2
+    },
+    {
+      "id": 3,
+      "dev_class": "Aruba LWAP",
+      "name": "host2",
+      "mgmt_ip": "3.3.3.3",
+      "status": "maintain",
+      "serial_number": "3333",
+      "firmware_version": "version_2",
+      "cr_number": "",
+      "cr_type": "Secondary",
+      "location_id": 1,
+      "device_model_id": 2
+    }
+    ]
+}

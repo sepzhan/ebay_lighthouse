@@ -1,0 +1,16 @@
+[uwsgi]
+master = true
+workers = 2
+module = lighthouse.wsgi
+https = 0.0.0.0:8000,foobar.crt,foobar.key
+logger = default stdio
+log-route = default ^((?!\{).)*$
+log-encoder = json:default {"logname": "access-log", "k8s-application": "null", "k8s-component": "null", "k8s-environment": "null", "k8s-node": "null", "k8s-pod": "null", "k8s-namespace": "null", "levelname": "INFO", "asctime": "${strftime:%%d/%%m/%%Y %%H:%%M:%%S}", "source": "uwsgi", "msg": "${msg}"}
+logger = applogger stdio
+log-route = applogger {
+log-encoder = format:applogger ${msg}
+log-encoder = nl
+logger-req = stdio
+log-format = "address": "%(addr)", "host": "%(host)", "method": "%(method)", "uri": "%(uri)", "protocol": "%(proto)", "resp_status": %(status), "resp_time": %(secs)
+log-req-encoder = format {"logname": "access-log", "k8s-application": "null", "k8s-component": "null", "k8s-environment": "null", "k8s-node": "null", "k8s-pod": "null", "k8s-namespace": "null", "levelname": "INFO", "asctime": "${strftime:%%d/%%m/%%Y %%H:%%M:%%S}", "source": "uwsgi-req", ${msg}}
+log-req-encoder = nl

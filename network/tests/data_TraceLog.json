@@ -1,0 +1,21 @@
+{
+  "location": {
+    "aac1": {
+      "id": 1,
+      "network_code": "aac1",
+      "region": "emea",
+      "city": "Aachen",
+      "wpr_code": "aah02",
+      "site_location_code": "",
+      "dc_env": "",
+      "address": "Karmeliterstrasse 10",
+      "work_hours": "",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_group": "",
+      "longitude": "6.0819",
+      "latitude": "50.7691",
+      "annotation": ""
+    }
+  }
+}

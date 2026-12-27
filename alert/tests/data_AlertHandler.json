@@ -1,0 +1,287 @@
+{
+  "aggregate_continuous_message": [
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 100,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    }
+  ],
+  "aggregate_new_event": [
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 100,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    },
+     {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    }
+  ],
+  "aggregate_harmless_alert_into_harmless_event": [
+    {
+      "status": "1",
+      "severity": "Harmless",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Harmless",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 100,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    }
+  ],
+  "aggregate_recovered_message": [
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    },
+    {
+      "status": "0",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 100,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    },
+    {
+      "status": "0",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 1000,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 1000,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    },
+    {
+      "status": "0",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 1000,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 1000,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    },
+    {
+      "status": "0",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 1000,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    }
+  ],
+  "aggregate_different_class_message": [
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class1",
+        "detail": "detail"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 10,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class2",
+        "detail": "detail"
+      }
+    }
+  ],
+  "aggregate_unclassified_message": [
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "trap": "true"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "host1",
+      "create_time": 10,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "trap": "true"
+      }
+    }
+  ],
+  "aggregate_stop_maintain_device_message": [
+    {
+      "status": "1",
+      "severity": "Harmless",
+      "ip": "1.1.1.1",
+      "hostname": "hostx",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "hostx",
+      "create_time": 100,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail"
+      }
+    }
+  ]
+}

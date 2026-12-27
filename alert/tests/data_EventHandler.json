@@ -1,0 +1,28 @@
+{
+  "event": {
+    "id": 1,
+    "hostname": "host0",
+    "device_status": "prod",
+    "console": "netops",
+    "alert_source": "zabbix",
+    "brief": "class:detail",
+    "extra": "",
+    "first_alert_time": "2012-01-01 00:00:00",
+    "last_alert_time": "1970-01-01T00:00:00Z",
+    "alerts": [1],
+    "severity": "critical",
+    "recovered": "no",
+    "message": "...",
+    "operation_status": "self-healing",
+    "flow_result_status": "no_result",
+    "last_operator": null,
+    "operation_history": [],
+    "note": "",
+    "ack_time_cost": 0,
+    "respond_time_cost": 0,
+    "troubleshooting_time_cost": 0,
+    "rcd_time_cost": 0,
+    "self_healing_time_cost": 0,
+    "incident_ticket_no": ""
+  }
+}

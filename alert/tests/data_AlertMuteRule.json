@@ -1,0 +1,44 @@
+{
+  "create_alter_mute_rule": [{
+                                 "host_name": "host1",
+                                 "brief": "**:**",
+                                 "message": "***"
+                               }],
+    "create_alter_mute_rules": [
+    {
+      "host_name": "host2",
+      "brief": "**:**",
+      "message": "***"
+    },
+    {
+      "host_name": "host3",
+      "brief": "##:##",
+      "message": "###"
+    }],
+    "remove_alert_mute_rule": {
+      "id": 1,
+      "host_name": "host4",
+      "brief": "**:**",
+      "message": "***",
+      "expire_datetime": "2020-07-18T07:00:00.000+00:00",
+      "creator": "jim"
+    },
+    "list_alert_mute_rules": [
+    {
+      "id": 2,
+      "host_name": "host5",
+      "brief": "**:**",
+      "message": "***",
+      "expire_datetime": "2020-07-18T07:00:00.000+00:00",
+      "creator": "jim"
+    },
+    {
+      "id": 3,
+      "host_name": "host6",
+      "brief": "##:##",
+      "message": "###",
+      "expire_datetime": "2020-07-19T07:00:00.000+00:00",
+      "creator": "sam"
+    }]
+
+}

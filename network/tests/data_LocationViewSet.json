@@ -1,0 +1,182 @@
+{
+  "preparation": {
+    "tag": {
+      "is_internet_exit": {
+        "id": 1,
+        "name": "is_internet_exit",
+        "description": "Internet Exit"
+      },
+      "d1drop": {
+        "id": 2,
+        "name": "d1drop",
+        "description": "D1 Drop"
+      }
+    },
+    "location": {
+      "aac1": {
+        "id": 1,
+        "network_code": "aac1",
+        "region": "emea",
+        "city": "Aachen",
+        "wpr_code": "aah02",
+        "site_location_code": "",
+        "dc_env": "",
+        "address": "Karmeliterstrasse 10",
+        "work_hours": "",
+        "contact_name": "",
+        "contact_email": "",
+        "contact_group": "",
+        "longitude": "6.0819",
+        "latitude": "50.7691",
+        "annotation": ""
+      },
+      "xxx": {
+        "id": 2,
+        "network_code": "xxx",
+        "region": "amer",
+        "city": "xxx",
+        "wpr_code": "xxx-1",
+        "site_location_code": "",
+        "dc_env": "",
+        "address": "Karmeliterstrasse 10",
+        "work_hours": "",
+        "contact_name": "",
+        "contact_email": "",
+        "contact_group": "",
+        "longitude": "6.2394",
+        "latitude": "50.0010",
+        "annotation": ""
+      }
+    }
+  },
+  "general": [
+    {
+      "id": 2,
+      "network_code": "xxx",
+      "tags": [],
+      "tag_ids": [],
+      "region": "amer",
+      "city": "xxx",
+      "wpr_code": "xxx-1",
+      "site_location_code": "",
+      "dc_env": "",
+      "address": "Karmeliterstrasse 10",
+      "work_hours": "",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_group": "",
+      "longitude": "6.2394",
+      "latitude": "50.0010",
+      "annotation": ""
+    },
+    {
+      "id": 1,
+      "network_code": "aac1",
+      "tags": [
+        {
+          "id": 1,
+          "name": "is_internet_exit",
+          "description": "Internet Exit"
+        },
+        {
+          "id": 2,
+          "name": "d1drop",
+          "description": "D1 Drop"
+        }
+      ],
+      "tag_ids": [
+        1,
+        2
+      ],
+      "region": "emea",
+      "city": "Aachen",
+      "wpr_code": "aah02",
+      "site_location_code": "",
+      "dc_env": "",
+      "address": "Karmeliterstrasse 10",
+      "work_hours": "",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_group": "",
+      "longitude": "6.0819",
+      "latitude": "50.7691",
+      "annotation": ""
+    }
+  ],
+  "general_report": [
+    {
+      "id": 2,
+      "tags__name": [],
+      "region": "amer",
+      "city": "xxx",
+      "network_code": "xxx",
+      "wpr_code": "xxx-1",
+      "site_location_code": "",
+      "dc_env": "",
+      "address": "Karmeliterstrasse 10",
+      "work_hours": "",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_group": "",
+      "longitude": "6.2394",
+      "latitude": "50.0010",
+      "annotation": ""
+    },
+    {
+      "id": 1,
+      "tags__name": [
+        "is_internet_exit",
+        "d1drop"
+      ],
+      "region": "emea",
+      "city": "Aachen",
+      "network_code": "aac1",
+      "wpr_code": "aah02",
+      "site_location_code": "",
+      "dc_env": "",
+      "address": "Karmeliterstrasse 10",
+      "work_hours": "",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_group": "",
+      "longitude": "6.0819",
+      "latitude": "50.7691",
+      "annotation": ""
+    }
+  ],
+  "filter": {
+    "city": {
+      "contains": "xx",
+      "icontains": "xx"
+    },
+    "network_code": {
+      "contains": "xx",
+      "icontains": "xx"
+    },
+    "region": {
+      "exact": "amer",
+      "in": "emea,amer"
+    },
+    "last_updated": {
+      "gte": "2020-11-11 00:00:00+00:00",
+      "lte": "2020-11-11 00:00:00+00:00"
+    },
+    "created_at": {
+      "gte": "2020-11-11 00:00:00+00:00",
+      "lte": "2020-11-11 00:00:00+00:00"
+    },
+    "address": {
+      "contains": "Karmeliterstrasse 10",
+      "icontains": "Karmeliterstrasse 10",
+      "exact": "Karmeliterstrasse 10"
+    },
+    "tags__id": {
+      "in": "1,2",
+      "exact": "1"
+    },
+    "id": {
+      "exact": "1",
+      "in": "1,2"
+    }
+  }
+}

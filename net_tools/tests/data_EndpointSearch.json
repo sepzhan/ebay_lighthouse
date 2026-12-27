@@ -1,0 +1,130 @@
+{
+  "clear_pass_group": [
+    {
+      "group_name": "group_name0",
+      "app_support_owner": "owner0",
+      "app_sys": "sys0",
+      "support_DL": "supportDL0@ebay.com"
+    },
+    {
+      "group_name": "group_name1",
+      "app_support_owner": "owner1",
+      "app_sys": "sys1",
+      "support_DL": "supportDL1@ebay.com"
+    },
+    {
+      "group_name": "group_name2",
+      "app_support_owner": "owner2",
+      "app_sys": "sys2",
+      "support_DL": "supportDL2@ebay.com"
+    }
+  ],
+  "endpoint_owner": [
+    {
+      "device_name": "device_name0",
+      "is_expired": false,
+      "last_sync_time": "2022-12-01 00:00:00",
+      "port_description": "desc0",
+      "port_status": true,
+      "endpoint_mac": "00:00:00:00:00:00",
+      "endpoint_ip": null,
+      "endpoint_name": "endpoint_name0",
+      "endpoint_owner": "endpoint_owner0",
+      "endpoint_type": "endpoint_type0",
+      "platform": "ClearPass"
+    },
+    {
+      "device_name": "device_name1",
+      "is_expired": false,
+      "last_sync_time": "2022-12-02 00:00:00",
+      "port_description": "desc1",
+      "port_status": true,
+      "endpoint_mac": "00:00:00:00:00:01",
+      "endpoint_ip": "2.2.2.2",
+      "endpoint_name": "endpoint_name1",
+      "endpoint_owner": "endpoint_owner1",
+      "endpoint_type": "endpoint_type1",
+      "platform": "ClearPass"
+    },
+    {
+      "device_name": "device_name2",
+      "is_expired": false,
+      "last_sync_time": "2022-12-03 00:00:00",
+      "port_description": "desc2",
+      "port_status": true,
+      "endpoint_mac": "00:00:00:00:00:02",
+      "endpoint_ip": "3.3.3.3",
+      "endpoint_name": "endpoint_name2",
+      "endpoint_owner": "endpoint_owner2",
+      "endpoint_type": "endpoint_type2",
+      "platform": "SmartIT"
+    },
+    {
+      "device_name": "device_name3",
+      "is_expired": false,
+      "last_sync_time": "2022-12-04 00:00:00",
+      "port_description": "desc3",
+      "port_status": true,
+      "endpoint_mac": "00:00:00:00:00:03",
+      "endpoint_ip": "4.4.4.4",
+      "endpoint_name": "endpoint_name3",
+      "endpoint_owner": "endpoint_owner3",
+      "endpoint_type": "endpoint_type3",
+      "platform": "SmartIT"
+    }
+  ],
+  "filter1": {
+    "device_name": {
+      "exact": "device_name0",
+      "in": "device_name0,device_name1,device_name2,device_name3"
+    },
+    "endpoint_name": {
+      "exact": "endpoint_name0",
+      "in": "endpoint_name0,endpoint_name1,endpoint_name2,endpoint_name3",
+      "contains": "endpoint_name",
+      "icontains": "endpoint_name"
+    },
+    "endpoint_owner": {
+      "exact": "endpoint_owner0",
+      "in": "endpoint_owner0,endpoint_owner1,endpoint_owner2,endpoint_owner3",
+      "contains": "endpoint_owner",
+      "icontains": "endpoint_owner"
+    },
+    "endpoint_type": {
+      "exact": "endpoint_type0",
+      "in": "endpoint_type0,endpoint_type1,endpoint_type2,endpoint_type3",
+      "contains": "endpoint_type",
+      "icontains": "endpoint_type"
+    },
+    "endpoint_mac": {
+      "exact": "00:00:00:00:00:02",
+      "in": "00:00:00:00:00:00,00:00:00:00:00:01,00:00:00:00:00:02,00:00:00:00:00:03"
+    }
+  },
+  "filter2": {
+    "group_name": {
+      "contains": "group",
+      "icontains": "group",
+      "exact": "group_name0",
+      "in": "group_name0,group_name1"
+    },
+    "app_support_owner": {
+      "contains": "owner",
+      "icontains": "owner",
+      "exact": "owner0",
+      "in": "owner0,owner1"
+    },
+    "app_sys": {
+      "contains": "sys",
+      "icontains": "sys",
+      "exact": "sys0",
+      "in": "sys0,sys1"
+    },
+    "support_DL": {
+      "contains": "supportDL",
+      "icontains": "supportDL",
+      "exact": "supportDL0@ebay.com",
+      "in": "supportDL0@ebay.com,supportDL1@ebay.com"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "devices": [
+    {
+      "id": 1,
+      "dev_class": "Cisco",
+      "name": "host0",
+      "mgmt_ip": "1.1.1.1",
+      "status": "pre_prod",
+      "serial_number": "1111",
+      "firmware_version": "version_1",
+      "cr_number": "xxx1",
+      "location_id": 1,
+      "device_model_id": 1
+    },
+    {
+      "id": 2,
+      "dev_class": "Arista Switch",
+      "name": "host2",
+      "mgmt_ip": "2.2.2.2",
+      "status": "prod",
+      "serial_number": "2222",
+      "firmware_version": "version_2",
+      "cr_number": "xxx2",
+      "location_id": 1,
+      "device_model_id": 1
+    },
+    {
+      "id": 3,
+      "dev_class": "Arista Switch",
+      "name": "host3",
+      "mgmt_ip": "3.3.3.3",
+      "status": "prod",
+      "serial_number": "3333",
+      "firmware_version": "version_2",
+      "cr_number": "xxx3",
+      "location_id": 1,
+      "device_model_id": 1
+    }
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "region": "EMEA",
+      "city": "DC",
+      "network_code": "network_code_1",
+      "longitude": 1.11,
+      "latitude": 0.11
+    }
+  ],
+  "modules": [
+    {
+      "id": 1,
+      "name": "module0",
+      "serial_number": "xxx",
+      "model_id": 1,
+      "status": "pre_prod"
+    },
+    {
+      "id": 2,
+      "name": "module1",
+      "serial_number": "***",
+      "model_id": 1,
+      "status": "pre_prod"
+    }
+  ]
+}

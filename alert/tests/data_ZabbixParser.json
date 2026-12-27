@@ -1,0 +1,108 @@
+{
+  "device_not_exists": [
+    {
+      "status": "1",
+      "severity": "Critical",
+      "hostname": "not_exists",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail",
+        "netsec_console": "true",
+        "trap": "true"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Critical",
+      "hostname": "host2",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail",
+        "netsec_console": "true",
+        "trap": "true"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Critical",
+      "hostname": "host3",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "class",
+        "detail": "detail",
+        "netsec_console": "true",
+        "trap": "true"
+      }
+    }
+  ],
+  "netsec_tag": {
+    "status": "1",
+    "severity": "Critical",
+    "hostname": "host1",
+    "create_time": 0,
+    "from": "zabbix",
+    "text": "...",
+    "tags": {
+      "class": "class",
+      "detail": "detail",
+      "netsec_console": "true"
+    }
+  },
+  "gpvpn_tag": {
+    "status": "1",
+    "severity": "Critical",
+    "hostname": "host1",
+    "create_time": 0,
+    "from": "zabbix",
+    "text": "...",
+    "tags": {
+      "class": "class",
+      "detail": "detail",
+      "vpn_console": "true"
+    }
+  },
+  "netops_tag": {
+    "status": "1",
+    "severity": "Critical",
+    "hostname": "host1",
+    "create_time": 0,
+    "from": "zabbix",
+    "text": "...",
+    "tags": {
+      "class": "class",
+      "detail": "detail"
+    }
+  },
+  "recovered": {
+    "status": "0",
+    "severity": "Critical",
+    "hostname": "host1",
+    "create_time": 0,
+    "from": "zabbix",
+    "text": "...",
+    "tags": {
+      "class": "class",
+      "detail": "detail"
+    }
+  },
+  "not_recovered": {
+    "status": "1",
+    "severity": "Critical",
+    "hostname": "host1",
+    "create_time": 0,
+    "from": "zabbix",
+    "text": "...",
+    "tags": {
+      "class": "class",
+      "detail": "detail"
+    }
+  }
+}

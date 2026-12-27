@@ -1,0 +1,101 @@
+{
+  "preparation": {
+    "model": {
+      "id": 1,
+      "pid": "2",
+      "eol": "2020-11-11",
+      "eos": "2020-11-11",
+      "eovs": "2020-11-11",
+      "eosw": "2020-11-11"
+    },
+    "device": {
+      "aac1-wr02": {
+        "id": 1,
+        "name": "aac1-wr02",
+        "dev_class": "Cisco Router",
+        "snmp_version": "v2c",
+        "mgmt_ip": "10.237.79.78",
+        "status": "prod",
+        "cr_number": "",
+        "description": "",
+        "serial_number": "FCZ184070S3",
+        "vendor": "Cisco",
+        "firmware_version": "15.5(3)M6a",
+        "mgmt_mac": "",
+        "licenses": [],
+        "location_id": 1,
+        "device_model_id": 1
+      }
+    }
+  },
+  "general": [
+    {
+      "id": 1,
+      "pid": "2",
+      "eol": "2020-11-11",
+      "eos": "2020-11-11",
+      "eovs": "2020-11-11",
+      "eosw": "2020-11-11"
+    }
+  ],
+  "general_report": [
+    {
+      "id": 1,
+      "pid": "2",
+      "eol": "2020-11-11",
+      "eos": "2020-11-11",
+      "eovs": "2020-11-11",
+      "eosw": "2020-11-11"
+    }
+  ],
+  "filter": {
+    "id": {
+      "exact": "1",
+      "in": "1,2"
+    },
+    "pid": {
+      "contains": "xx",
+      "icontains": "xx"
+    },
+    "last_updated": {
+      "gte": "2020-11-11 00:00:00+00:00",
+      "lte": "2020-11-11 00:00:00+00:00"
+    },
+    "created_at": {
+      "gte": "2020-11-11 00:00:00+00:00",
+      "lte": "2020-11-11 00:00:00+00:00"
+    },
+    "eol": {
+      "gte": "2020-11-11",
+      "lte": "2020-11-11",
+      "contains": "2020-11-11",
+      "icontains": "2020-11-11",
+      "exact": "2020-11-11"
+    },
+    "eos": {
+      "gte": "2020-11-11",
+      "lte": "2020-11-11",
+      "contains": "2020-11-11",
+      "icontains": "2020-11-11",
+      "exact": "2020-11-11"
+    },
+    "eovs": {
+      "gte": "2020-11-11",
+      "lte": "2020-11-11",
+      "contains": "2020-11-11",
+      "icontains": "2020-11-11",
+      "exact": "2020-11-11"
+    },
+    "eosw": {
+      "gte": "2020-11-11",
+      "lte": "2020-11-11",
+      "contains": "2020-11-11",
+      "icontains": "2020-11-11",
+      "exact": "2020-11-11"
+    },
+    "type": {
+      "exact": "device",
+      "in": "device,module"
+    }
+  }
+}

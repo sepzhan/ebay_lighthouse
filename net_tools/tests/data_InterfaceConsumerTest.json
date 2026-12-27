@@ -1,0 +1,32 @@
+{
+  "interface_bases": [
+    {
+      "device_name": "host0",
+      "name": "e0/0",
+      "ad_status": true,
+      "op_status": true,
+      "mac_addr": "XXXX",
+      "description": "123",
+      "update_flag": 1
+
+    },
+    {
+      "device_name": "host0",
+      "name": "e0/0",
+      "ad_status": true,
+      "op_status": true,
+      "mac_addr": "XXXX",
+      "description": "123",
+      "update_flag": 1
+    },
+    {
+      "device_name": "host0",
+      "name": "e0/1",
+      "ad_status": true,
+      "op_status": true,
+      "mac_addr": "YYYY",
+      "description": "456",
+      "update_flag": 1
+    }
+  ]
+}

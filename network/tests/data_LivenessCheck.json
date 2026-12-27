@@ -1,0 +1,72 @@
+{
+  "devices": [
+    {
+      "id": 1,
+      "dev_class": "Aruba LWAP",
+      "name": "host0",
+      "mgmt_ip": "1.1.1.1",
+      "status": "prod",
+      "serial_number": "1111",
+      "controller_ip": "2.2.2.2",
+      "liveness": "Waiting Check",
+      "device_model_id": 1
+    },
+    {
+      "id": 2,
+      "dev_class": "Aruba WLC",
+      "name": "host1",
+      "mgmt_ip": "2.2.2.2",
+      "status": "prod",
+      "serial_number": "2222",
+      "device_model_id": 1
+    },
+    {
+      "id": 3,
+      "dev_class": "Aruba LWAP",
+      "name": "host2",
+      "mgmt_ip": "3.3.3.3",
+      "status": "prod",
+      "serial_number": "3333",
+      "controller_ip": "2.2.2.2",
+      "liveness": "Checking",
+      "device_model_id": 1,
+      "cr_start_datetime": "2021-10-10",
+      "cr_end_datetime": "2021-10-10",
+      "cr_type": "Secondary",
+      "liveness_check_start_datetime": "2021-10-10",
+      "cr_number": "xxx"
+    },
+    {
+      "id": 4,
+      "dev_class": "Aruba LWAP",
+      "name": "host3",
+      "mgmt_ip": "4.4.4.4",
+      "status": "prod",
+      "serial_number": "4444",
+      "controller_ip": "2.2.2.2",
+      "liveness": "Checking",
+      "device_model_id": 1,
+      "cr_start_datetime": "2021-10-10",
+      "cr_end_datetime": "2021-10-10",
+      "cr_type": "Secondary",
+      "liveness_check_start_datetime": "2021-10-10",
+      "cr_number": "yyy"
+    },
+    {
+      "id": 5,
+      "dev_class": "Aruba LWAP",
+      "name": "host4",
+      "mgmt_ip": "4.4.4.4",
+      "status": "prod",
+      "serial_number": "4444",
+      "controller_ip": "2.2.2.2",
+      "liveness": "Checking",
+      "device_model_id": 1,
+      "cr_start_datetime": "2021-10-10",
+      "cr_end_datetime": "2021-10-10",
+      "cr_type": "Secondary",
+      "liveness_check_start_datetime": "2021-10-09",
+      "cr_number": "zzz"
+    }
+  ]
+}

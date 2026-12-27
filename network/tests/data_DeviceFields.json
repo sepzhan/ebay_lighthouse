@@ -1,0 +1,192 @@
+{
+  "TestSyncInterfaceModuleNum": {
+    "devices": [
+      {
+        "id": 1,
+        "dev_class": "Juniper Router",
+        "name": "host0",
+        "mgmt_ip": "1.1.1.1",
+        "status": "pre_prod",
+        "serial_number": "1111",
+        "firmware_version": "version_1",
+        "cr_number": "xxx1",
+        "device_model_id": 1
+      },
+      {
+        "id": 2,
+        "dev_class": "Juniper Router",
+        "name": "host1",
+        "mgmt_ip": "2.2.2.2",
+        "status": "pre_prod",
+        "serial_number": "2222",
+        "firmware_version": "version_1",
+        "cr_number": "xxx1",
+        "device_model_id": 1
+      }
+    ],
+    "modules": [
+      {
+        "id": 1,
+        "name": "module0",
+        "serial_number": "xxx",
+        "device_id": 1,
+        "status": "Prod"
+      },
+      {
+        "id": 2,
+        "name": "module1",
+        "serial_number": "***",
+        "device_id": 1,
+        "status": "Prod"
+      },
+      {
+        "id": 3,
+        "name": "module0",
+        "serial_number": "@@@",
+        "device_id": 2,
+        "status": "pre_prod"
+      },
+      {
+        "id": 4,
+        "name": "module1",
+        "serial_number": "###",
+        "device_id": 2,
+        "status": "pre_prod"
+      }
+    ],
+    "interfaces": [
+      {
+        "id": 1,
+        "device_name": "host0",
+        "name": "e0/0",
+        "ad_status": true,
+        "op_status": true,
+        "mac_addr": "XXXX",
+        "description": "123"
+      },
+      {
+        "id": 2,
+        "device_name": "host1",
+        "name": "e0/0",
+        "ad_status": true,
+        "op_status": true,
+        "mac_addr": "XXXX",
+        "description": "123"
+      }
+    ],
+    "models": [
+      {
+        "id": 1,
+        "pid": 1
+      }
+    ]
+  },
+  "TestApControllerRelation": {
+    "devices": [
+      {
+        "id": 1,
+        "dev_class": "Aruba WLC",
+        "name": "controller0",
+        "mgmt_ip": "1.1.1.1",
+        "status": "prod",
+        "serial_number": "1111",
+        "firmware_version": "version_1",
+        "cr_number": "xxx1",
+        "device_model_id": 1
+      },
+      {
+        "id": 2,
+        "dev_class": "Aruba WLC",
+        "name": "controller1",
+        "mgmt_ip": "1.1.1.2",
+        "status": "prod",
+        "serial_number": "5555",
+        "firmware_version": "version_1",
+        "cr_number": "xxx1",
+        "device_model_id": 1
+      },
+      {
+        "id": 3,
+        "dev_class": "Aruba LWAP",
+        "name": "ap0",
+        "mgmt_ip": "2.2.2.2",
+        "status": "prod",
+        "serial_number": "2222",
+        "firmware_version": "version_1",
+        "cr_number": "xxx1",
+        "device_model_id": 1
+      },
+      {
+        "id": 4,
+        "dev_class": "Aruba LWAP",
+        "name": "ap1",
+        "mgmt_ip": "3.3.3.3",
+        "status": "prod",
+        "serial_number": "3333",
+        "firmware_version": "version_1",
+        "cr_number": "xxx1",
+        "device_model_id": 1
+      },
+      {
+        "id": 5,
+        "dev_class": "Aruba LWAP",
+        "name": "ap2",
+        "mgmt_ip": "4.4.4.4",
+        "status": "prod",
+        "serial_number": "4444",
+        "firmware_version": "version_1",
+        "cr_number": "xxx1",
+        "device_model_id": 1
+      }
+    ],
+    "models": [
+      {
+        "id": 1,
+        "pid": 1
+      }
+    ]
+  },
+  "TestApSwitchRelation": {
+    "devices": [
+      {
+        "id": 1,
+        "dev_class": "Cisco IOS Switch",
+        "name": "switch0",
+        "mgmt_ip": "1.1.1.1",
+        "status": "prod",
+        "serial_number": "1111",
+        "firmware_version": "version_1",
+        "cr_number": "xxx1",
+        "device_model_id": 1
+      },
+      {
+        "id": 2,
+        "dev_class": "Aruba LWAP",
+        "name": "ap0",
+        "mgmt_ip": "2.2.2.2",
+        "status": "prod",
+        "serial_number": "2222",
+        "firmware_version": "version_1",
+        "cr_number": "xxx1",
+        "device_model_id": 1
+      },
+      {
+        "id": 3,
+        "dev_class": "Aruba LWAP",
+        "name": "ap1",
+        "mgmt_ip": "3.3.3.3",
+        "status": "prod",
+        "serial_number": "3333",
+        "firmware_version": "version_1",
+        "cr_number": "xxx1",
+        "device_model_id": 1
+      }
+    ],
+    "models": [
+      {
+        "id": 1,
+        "pid": 1
+      }
+    ]
+  }
+}

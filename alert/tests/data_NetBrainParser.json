@@ -1,0 +1,66 @@
+{
+  "device_not_exists": [
+    {
+      "severity": "WARNING",
+      "hostname": "not_exists",
+      "create_time": 0,
+      "from": "netbrain",
+      "text": "...",
+      "tags": {
+        "class": "class"
+      }
+    },
+    {
+      "severity": "WARNING",
+      "hostname": "host2",
+      "create_time": 0,
+      "from": "netbrain",
+      "text": "...",
+      "tags": {
+        "class": "class"
+      }
+    },
+    {
+      "severity": "WARNING",
+      "hostname": "host3",
+      "create_time": 0,
+      "from": "netbrain",
+      "text": "...",
+      "tags": {
+        "class": "class"
+      }
+    }
+  ],
+  "netsec_tag": {
+    "severity": "WARNING",
+    "hostname": "host1",
+    "create_time": 0,
+    "from": "netbrain",
+    "text": "...",
+    "tags": {
+      "class": "class",
+      "netsec_console": true
+    }
+  },
+  "netops_tag": {
+    "severity": "WARNING",
+    "hostname": "host1",
+    "create_time": 0,
+    "from": "netbrain",
+    "text": "...",
+    "tags": {
+      "class": "class"
+    },
+    "extra": "extra"
+  },
+  "not_recovered": {
+    "severity": "WARNING",
+    "hostname": "host1",
+    "create_time": 0,
+    "from": "netbrain",
+    "text": "...",
+    "tags": {
+      "class": "class"
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "preparation": {
+    "devices": [
+      {
+        "id": 1,
+        "name": "aac1-wr01",
+        "dev_class": "Cisco Router",
+        "snmp_version": "v2c",
+        "mgmt_ip": "10.237.79.78",
+        "status": "prod",
+        "cr_number": "",
+        "description": "",
+        "serial_number": "FCZ184070S3",
+        "vendor": "Cisco",
+        "firmware_version": "15.5(3)M6a",
+        "mgmt_mac": "",
+        "licenses": [],
+        "device_model_id": 2
+      },
+      {
+        "id": 2,
+        "name": "aac1-wr02",
+        "dev_class": "Cisco Router",
+        "snmp_version": "v2c",
+        "mgmt_ip": "10.237.79.79",
+        "status": "prod",
+        "cr_number": "",
+        "description": "",
+        "serial_number": "FCZ184070S3",
+        "vendor": "Cisco",
+        "firmware_version": "15.5(3)M6a",
+        "mgmt_mac": "",
+        "licenses": [],
+        "device_model_id": 2
+      }
+    ],
+    "module_model": {
+      "id": 1,
+      "pid": "2",
+      "eol": null,
+      "eos": null,
+      "eovs": null,
+      "eosw": null
+    },
+    "device_model": {
+      "id": 2,
+      "pid": "2",
+      "type": "device"
+    },
+    "module": [
+      {
+        "id": 1,
+        "serial_number": "CAT2349L389",
+        "name": "Supervisor(slot 6)",
+        "status": "prod",
+        "is_missing": false,
+        "replacement": "",
+        "device_id": 1,
+        "model_id": 1
+      },
+      {
+        "id": 2,
+        "serial_number": "xxxxx",
+        "name": "xxx",
+        "status": "prod",
+        "is_missing": false,
+        "replacement": "",
+        "device": null,
+        "model_id": 1
+      }
+    ]
+  },
+  "general": [
+    {
+      "id": 2,
+      "model__pid": "2",
+      "model__eol": null,
+      "model__eos": null,
+      "model__eovs": null,
+      "model__eosw": null,
+      "serial_number": "xxxxx",
+      "device__name": "",
+      "name": "xxx",
+      "status": "prod",
+      "is_missing": false,
+      "replacement": "",
+      "device": null,
+      "model": 1
+    },
+    {
+      "id": 1,
+      "model__pid": "2",
+      "model__eol": null,
+      "model__eos": null,
+      "model__eovs": null,
+      "model__eosw": null,
+      "serial_number": "CAT2349L389",
+      "device__name": "aac1-wr01",
+      "name": "Supervisor(slot 6)",
+      "status": "prod",
+      "is_missing": false,
+      "replacement": "",
+      "device": 1,
+      "model": 1
+    }
+  ],
+  "general_report": [
+    {
+      "id": 2,
+      "device__name": "",
+      "device__dev_class": "",
+      "device__serial_number": "",
+      "model__pid": "2",
+      "model__eol": null,
+      "model__eos": null,
+      "model__eovs": null,
+      "model__eosw": null,
+      "name": "xxx",
+      "serial_number": "xxxxx",
+      "status": "prod",
+      "is_missing": false,
+      "replacement": "",
+      "device": null,
+      "model": 1
+    },
+    {
+      "id": 1,
+      "device__name": "aac1-wr01",
+      "device__dev_class": "Cisco Router",
+      "device__serial_number": "FCZ184070S3",
+      "model__pid": "2",
+      "model__eol": null,
+      "model__eos": null,
+      "model__eovs": null,
+      "model__eosw": null,
+      "name": "Supervisor(slot 6)",
+      "serial_number": "CAT2349L389",
+      "status": "prod",
+      "is_missing": false,
+      "replacement": "",
+      "device": 1,
+      "model": 1
+    }
+  ],
+  "filter": {
+    "name": {
+      "contains": "xx",
+      "icontains": "xx"
+    },
+    "device__name": {
+      "exact": "xx",
+      "in": "xx,xxx",
+      "contains": "xx",
+      "icontains": "xx"
+    },
+    "model__pid": {
+      "exact": "xx",
+      "in": "xx,xxx",
+      "contains": "xx",
+      "icontains": "xx"
+    },
+    "serial_number": {
+      "exact": "xx",
+      "in": "xx,xxx",
+      "contains": "xx",
+      "icontains": "xx"
+    },
+    "status": {
+      "exact": "prod",
+      "in": "pre_prod,prod"
+    },
+    "last_updated": {
+      "gte": "2020-11-11 00:00:00+00:00",
+      "lte": "2020-11-11 00:00:00+00:00"
+    },
+    "created_at": {
+      "gte": "2020-11-11 00:00:00+00:00",
+      "lte": "2020-11-11 00:00:00+00:00"
+    },
+    "model__eol": {
+      "gte": "2020-11-11",
+      "lte": "2020-11-11",
+      "contains": "2020-11-11",
+      "icontains": "2020-11-11",
+      "exact": "2020-11-11"
+    },
+    "model__eos": {
+      "gte": "2020-11-11",
+      "lte": "2020-11-11",
+      "contains": "2020-11-11",
+      "icontains": "2020-11-11",
+      "exact": "2020-11-11"
+    },
+    "model__eovs": {
+      "gte": "2020-11-11",
+      "lte": "2020-11-11",
+      "contains": "2020-11-11",
+      "icontains": "2020-11-11",
+      "exact": "2020-11-11"
+    },
+    "model__eosw": {
+      "gte": "2020-11-11",
+      "lte": "2020-11-11",
+      "contains": "2020-11-11",
+      "icontains": "2020-11-11",
+      "exact": "2020-11-11"
+    },
+    "is_missing": {
+      "exact": "True"
+    },
+    "device__id": {
+      "exact": "1",
+      "in": "1,2"
+    },
+    "model__id": {
+      "exact": "1",
+      "in": "1,2"
+    },
+    "id": {
+      "exact": "1",
+      "in": "1,2"
+    }
+  }
+}

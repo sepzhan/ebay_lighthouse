@@ -1,0 +1,78 @@
+{
+  "interface_bases": [
+    {
+      "device_name": "host0",
+      "name": "e0/0",
+      "ad_status": true,
+      "op_status": true,
+      "mac_addr": "XXXX",
+      "description": "TRUNK123"
+    },
+    {
+      "device_name": "host1",
+      "name": "e0/1",
+      "ad_status": true,
+      "op_status": true,
+      "mac_addr": "YYYY",
+      "description": "TRUNK456"
+    },
+    {
+      "device_name": "host2",
+      "name": "e0/2",
+      "ad_status": true,
+      "op_status": true,
+      "mac_addr": "ZZZZ",
+      "description": "TRUNK789"
+    },
+    {
+      "device_name": "host3",
+      "name": "e0/3",
+      "ad_status": true,
+      "op_status": true,
+      "mac_addr": "XXXX",
+      "description": "100"
+    }
+  ],
+  "endpoints": [
+    {
+      "mac_addr": "00:00:00:00:00:00",
+      "ip_addr": "11.11.11.11",
+      "vlan": 21,
+      "device_name": "host0",
+      "interface_name": "e0/0",
+      "is_expired": false
+    },
+    {
+      "mac_addr": "01:01:01:01:01:01",
+      "ip_addr": "12.12.12.12",
+      "vlan": 22,
+      "device_name": "host1",
+      "interface_name": "e0/1",
+      "is_expired": false
+    },
+    {
+      "mac_addr": "02:02:02:02:02:02",
+      "ip_addr": "13.13.13.13",
+      "vlan": 23,
+      "device_name": "host2",
+      "interface_name": "e0/2",
+      "is_expired": true
+    },
+    {
+      "mac_addr": "03:03:03:03:03:03",
+      "ip_addr": "14.14.14.14",
+      "vlan": 24,
+      "device_name": "host3",
+      "interface_name": "e0/3",
+      "is_expired": true
+    },
+    {
+      "mac_addr": "04:04:04:04:04:04",
+      "ip_addr": "15.15.15.15",
+      "vlan": 25,
+      "device_name": "host4",
+      "interface_name": "e0/4",
+      "is_expired": false
+    }
+  ]
+}

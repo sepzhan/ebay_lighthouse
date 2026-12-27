@@ -1,0 +1,127 @@
+@startuml
+class Location {
+    + region
+    + city
+    + network_code
+    + wpr_code
+    + site_location_code
+    + dc_env
+    + address
+    + work_hours
+    + contact_name
+    + contact_email
+    + contact_group
+    + longitude
+    + latitude
+    + annotation
+    + tags
+    + created_at
+    + last_updated
+}
+
+class LocationTag {
+    + name
+    + description
+}
+
+class Rack {
+    + location
+    + room_number
+    + total_units
+    + created_at
+    + last_updated
+}
+
+class Device {
+    + location
+    + rack
+    + rack_from
+    + rack_to
+    + dev_class
+    + name
+    + mgmt_ip
+    + status
+    + cr_number
+    + description
+    + model
+    + serial_number
+    + vendor
+    + firmware_version
+    + mgmt_mac
+    + licenses
+    + cr_start_datetime
+    + cr_end_datetime
+    + created_at
+    + last_updated
+}
+
+class Module {
+    + device
+    + model
+    + name
+    + serial_number
+    + status
+    + is_missing
+    + replacement
+    + created_at
+    + last_updated
+}
+
+class ModuleModel {
+    + pid
+    + eos
+    + eol
+    + eovs
+    + eosw
+    + created_at
+    + last_updated
+}
+
+class Event {
+    + device
+    + breif
+    + extra
+    + first_alert_time
+    + last_alert_time
+    + alerts
+    + severity
+    + recovered
+    + message
+    + operation_status
+    + flow_result_status
+    + last_operator
+    + operation_history
+    + note
+    + ack_time_cost
+    + respond_time_cost
+    + troubleshooting_time_cost
+    + rcd_time_cost
+    + self_healing_time_cost
+    + incident_ticket_no
+    + tags
+}
+
+class EventTag {
+    + name
+    + description
+}
+
+class AlertMuteRule {
+    + host_name
+    + brief
+    + message
+    + expire_datetime
+    + is_active
+    + creator
+}
+
+Location::tags "many" -- "many" LocationTag
+Rack::location "many" -- "one" Location
+Device::location "many" -- "one" Location
+Device::rack "many" -- "one" Rack
+Module::device "many" -- "one" Device
+Module::model "many" -- "one" ModuleModel
+
+Event::device "many" -- "one" Device
+Event::tags "many" -- "many" EventTag
+@enduml

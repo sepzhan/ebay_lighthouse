@@ -1,0 +1,459 @@
+{
+  "preparation": {
+    "tag": {
+      "id": 1,
+      "name": "fw_log_server",
+      "description": "FW Log Server"
+    },
+    "location": {
+      "aac1": {
+        "id": 1,
+        "network_code": "aac1",
+        "region": "emea",
+        "city": "Aachen",
+        "wpr_code": "aah02",
+        "site_location_code": "",
+        "dc_env": "",
+        "address": "Karmeliterstrasse 10",
+        "work_hours": "",
+        "contact_name": "",
+        "contact_email": "",
+        "contact_group": "",
+        "longitude": "6.0819",
+        "latitude": "50.7691",
+        "annotation": ""
+      }
+    },
+    "model": {
+      "id": 1,
+      "pid": "a",
+      "type": "device"
+    },
+    "device": {
+      "aac1-wr02": {
+        "id": 1,
+        "name": "aac1-wr02",
+        "dev_class": "Cisco Router",
+        "snmp_version": "v2c",
+        "mgmt_ip": "10.237.79.78",
+        "status": "prod",
+        "cr_number": "",
+        "description": "",
+        "serial_number": "FCZ184070S3",
+        "vendor": "Cisco",
+        "firmware_version": "15.5(3)M6a",
+        "mgmt_mac": "",
+        "licenses": [],
+        "location_id": 1,
+        "device_model_id": 1
+      },
+      "aar1-wr02": {
+        "id": 2,
+        "name": "aar1-wr02",
+        "dev_class": "Cisco Router",
+        "snmp_version": "v2c",
+        "mgmt_ip": "10.238.54.78",
+        "status": "prod",
+        "cr_number": "",
+        "description": "",
+        "serial_number": "FCZ16337MJ6",
+        "vendor": "Cisco",
+        "firmware_version": "15.5(3)M6a",
+        "mgmt_mac": "",
+        "licenses": [],
+        "location_id": null,
+        "device_model_id": 1
+      },
+      "lvs-panlogs-a": {
+        "id": 3,
+        "name": "lvs-panlogs-a",
+        "dev_class": "Palo Alto Firewall",
+        "snmp_version": "v2c",
+        "mgmt_ip": "10.237.88.88",
+        "status": "prod",
+        "cr_number": "",
+        "description": "",
+        "serial_number": "007307001594",
+        "vendor": "Palo Alto Networks",
+        "firmware_version": "9.0.9",
+        "mgmt_mac": "",
+        "licenses": [],
+        "location_id": null,
+        "device_model_id": 1
+      }
+    }
+  },
+  "general": [
+    {
+      "id": 3,
+      "name": "lvs-panlogs-a",
+      "location__network_code": "",
+      "tags": [
+        {
+          "id": 1,
+          "name": "fw_log_server",
+          "description": "FW Log Server"
+        }
+      ],
+      "tag_ids": [
+        1
+      ],
+      "dev_class": "Palo Alto Firewall",
+      "snmp_version": "v2c",
+      "mgmt_ip": "10.237.88.88",
+      "status": "prod",
+      "cr_number": "",
+      "description": "",
+      "serial_number": "007307001594",
+      "vendor": "Palo Alto Networks",
+      "firmware_version": "9.0.9",
+      "mgmt_mac": "",
+      "licenses": [],
+      "cr_start_datetime": null,
+      "cr_end_datetime": null,
+      "location": null
+    },
+    {
+      "id": 2,
+      "name": "aar1-wr02",
+      "location__network_code": "",
+      "tags": [],
+      "tag_ids": [],
+      "dev_class": "Cisco Router",
+      "snmp_version": "v2c",
+      "mgmt_ip": "10.238.54.78",
+      "status": "prod",
+      "cr_number": "",
+      "description": "",
+      "serial_number": "FCZ16337MJ6",
+      "vendor": "Cisco",
+      "firmware_version": "15.5(3)M6a",
+      "mgmt_mac": "",
+      "licenses": [],
+      "cr_start_datetime": null,
+      "cr_end_datetime": null,
+      "location": null
+    },
+    {
+      "id": 1,
+      "name": "aac1-wr02",
+      "location__network_code": "aac1",
+      "location__region": "emea",
+      "tags": [],
+      "tag_ids": [],
+      "dev_class": "Cisco Router",
+      "snmp_version": "v2c",
+      "mgmt_ip": "10.237.79.78",
+      "status": "prod",
+      "cr_number": "",
+      "description": "",
+      "serial_number": "FCZ184070S3",
+      "vendor": "Cisco",
+      "firmware_version": "15.5(3)M6a",
+      "mgmt_mac": "",
+      "licenses": [],
+      "cr_start_datetime": null,
+      "cr_end_datetime": null,
+      "location": 1
+    }
+  ],
+  "general_report": [
+    {
+      "id": 3,
+      "name": "lvs-panlogs-a",
+      "location__network_code": "",
+      "dev_class": "Palo Alto Firewall",
+      "snmp_version": "v2c",
+      "mgmt_ip": "10.237.88.88",
+      "status": "prod",
+      "cr_number": "",
+      "description": "",
+      "serial_number": "007307001594",
+      "vendor": "Palo Alto Networks",
+      "firmware_version": "9.0.9",
+      "mgmt_mac": "",
+      "licenses": [],
+      "cr_start_datetime": null,
+      "cr_end_datetime": null,
+      "location": null
+    },
+    {
+      "id": 2,
+      "location__network_code": "",
+      "tags__name": [],
+      "dev_class": "Cisco Router",
+      "name": "aar1-wr02",
+      "snmp_version": "v2c",
+      "mgmt_ip": "10.238.54.78",
+      "status": "prod",
+      "cr_number": "",
+      "description": "",
+      "serial_number": "FCZ16337MJ6",
+      "vendor": "Cisco",
+      "firmware_version": "15.5(3)M6a",
+      "mgmt_mac": "",
+      "licenses": [],
+      "cr_start_datetime": null,
+      "cr_end_datetime": null,
+      "location": null
+    },
+    {
+      "id": 1,
+      "location__network_code": "aac1",
+      "location__region": "emea",
+      "tags__name": [],
+      "dev_class": "Cisco Router",
+      "name": "aac1-wr02",
+      "snmp_version": "v2c",
+      "mgmt_ip": "10.237.79.78",
+      "status": "prod",
+      "cr_number": "",
+      "description": "",
+      "serial_number": "FCZ184070S3",
+      "vendor": "Cisco",
+      "firmware_version": "15.5(3)M6a",
+      "mgmt_mac": "",
+      "licenses": [],
+      "cr_start_datetime": null,
+      "cr_end_datetime": null,
+      "location": 1
+    }
+  ],
+  "filter": {
+    "name": {
+      "exact": "xx",
+      "in": "xx,xxx",
+      "contains": "xx",
+      "icontains": "xx"
+    },
+    "description": {
+      "contains": "xx",
+      "icontains": "xx"
+    },
+    "dev_class": {
+      "exact": "Cisco IOS Switch",
+      "in": "Aruba LWAP,Cisco IOS Switch"
+    },
+    "serial_number": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "status": {
+      "exact": "prod",
+      "in": "pre_prod,prod"
+    },
+    "last_updated": {
+      "gte": "2020-11-11 00:00:00+00:00",
+      "lte": "2020-11-11 00:00:00+00:00"
+    },
+    "support_expire_date": {
+      "gte": "2020-11-11",
+      "lte": "2020-11-11"
+    },
+    "created_at": {
+      "gte": "2020-11-11 00:00:00+00:00",
+      "lte": "2020-11-11 00:00:00+00:00"
+    },
+    "firmware_version": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "mgmt_ip": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "cr_number": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "location__network_code": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "location__region": {
+      "contains": "emea",
+      "icontains": "emea",
+      "exact": "emea",
+      "in": "emea,xxx"
+    },
+    "tags__id": {
+      "in": "1,2",
+      "exact": "1"
+    },
+    "device_model__id": {
+      "exact": "1",
+      "in": "1,2"
+    },
+    "controller_ip": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "uplink_hostname": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "uplink_interface": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "location__id": {
+      "exact": "1",
+      "in": "1,2"
+    },
+    "ethernet_mac": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "wifi_mac": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "id": {
+      "exact": "1",
+      "in": "1,2"
+    }
+  },
+  "multiple_decom_devices": [
+    {
+      "dev_class": "Arista Switch",
+      "name": "host0",
+      "mgmt_ip": "1.1.1.1",
+      "status": "prod",
+      "device_model": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host0",
+      "mgmt_ip": "1.1.1.1",
+      "status": "decom",
+      "device_model": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host0",
+      "mgmt_ip": "1.1.1.1",
+      "status": "decom",
+      "device_model": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host0",
+      "mgmt_ip": "1.1.1.1",
+      "status": "prod",
+      "device_model": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host0",
+      "mgmt_ip": "1.1.1.1",
+      "device_model": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host0",
+      "mgmt_ip": "1.1.1.1",
+      "status": "dispose",
+      "device_model": 1
+    }
+  ],
+  "serial_number_unique": [
+    {
+      "dev_class": "Arista Switch",
+      "name": "host1",
+      "serial_number": "",
+      "status": "prod",
+      "device_model": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host2",
+      "serial_number": "XXXFFFYYY",
+      "status": "prod",
+      "device_model": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host3",
+      "status": "prod",
+      "device_model": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host3",
+      "serial_number": "XXXFFFYYY",
+      "status": "decom",
+      "device_model": 1
+    }
+  ],
+  "mgmt_ip_unique": [
+    {
+      "dev_class": "Arista Switch",
+      "name": "host1",
+      "mgmt_ip": "1.1.1.1",
+      "status": "prod",
+      "device_model": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host2",
+      "mgmt_ip": "1.1.1.1",
+      "status": "prod",
+      "device_model": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host3",
+      "status": "prod",
+      "device_model": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host4",
+      "status": "prod",
+      "device_model": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host1",
+      "mgmt_ip": "1.1.1.1",
+      "status": "decom",
+      "device_model": 1
+    }
+  ],
+  "update_device_status": [
+    {
+      "dev_class": "Arista Switch",
+      "name": "host0",
+      "mgmt_ip": "1.1.1.1",
+      "status": "prod",
+      "device_model_id": 1
+    },
+    {
+      "dev_class": "Arista Switch",
+      "name": "host0",
+      "mgmt_ip": "1.1.1.1",
+      "status": "decom",
+      "device_model_id": 1
+    }
+  ]
+}

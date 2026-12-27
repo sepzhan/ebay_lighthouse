@@ -1,0 +1,38 @@
+{
+  "preparation": [
+    {
+      "id": 1,
+      "name": "aac1-wr02",
+      "dev_class": "Cisco Router",
+      "snmp_version": "v2c",
+      "mgmt_ip": "10.237.79.78",
+      "status": "prod",
+      "cr_number": "",
+      "description": "",
+      "serial_number": "FCZ184070S3",
+      "vendor": "Cisco",
+      "firmware_version": "15.5(3)M6a",
+      "mgmt_mac": "",
+      "licenses": [],
+      "location_id": 1,
+      "device_model_id": 1
+    },
+    {
+      "id": 2,
+      "name": "aar1-wr02",
+      "dev_class": "Cisco Router",
+      "snmp_version": "v2c",
+      "mgmt_ip": "10.238.54.78",
+      "status": "decom",
+      "cr_number": "",
+      "description": "",
+      "serial_number": "FCZ16337MJ6",
+      "vendor": "Cisco",
+      "firmware_version": "15.5(3)M6a",
+      "mgmt_mac": "",
+      "licenses": [],
+      "location_id": null,
+      "device_model_id": 1
+    }
+  ]
+}

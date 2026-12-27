@@ -1,0 +1,15 @@
+{
+  "create_time": 0,
+  "from": "zabbix",
+  "hostname": "host1",
+  "ip": "1.1.1.1",
+  "severity": "Critical",
+  "status": "1",
+  "tags": {
+    "trap": "true",
+    "class": "/Common/ssopa.corp.ebay.com6.crt",
+    "detail": "Certificate about to expire",
+    "netsec_console": "true"
+  },
+  "text": "/Common/ssopa.corp.ebay.com6.crt Expires at May 11 23:59:59 2022 GMT"
+}

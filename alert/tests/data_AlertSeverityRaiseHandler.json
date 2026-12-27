@@ -1,0 +1,30 @@
+{
+  "ap_down_alert1": {
+    "status": "1",
+    "severity": "Minor",
+    "ip": "1.1.1.1",
+    "hostname": "host1",
+    "create_time": 0,
+    "from": "zabbix",
+    "text": "xxx",
+    "tags": {
+      "class": "HW Status",
+      "detail": "AP Down",
+      "device_name": "host3"
+    }
+  },
+  "ap_down_alert2": {
+    "status": "1",
+    "severity": "Minor",
+    "ip": "1.1.1.2",
+    "hostname": "host2",
+    "create_time": 0,
+    "from": "zabbix",
+    "text": "xxx",
+    "tags": {
+      "class": "HW Status",
+      "detail": "AP Down",
+      "device_name": "host4"
+    }
+  }
+}

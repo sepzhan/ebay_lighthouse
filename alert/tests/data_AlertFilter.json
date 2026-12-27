@@ -1,0 +1,80 @@
+{
+  "filter_prod": {
+    "status": "1",
+    "severity": "Critical",
+    "ip": "1.1.1.1",
+    "hostname": "host1",
+    "create_time": 0,
+    "from": "zabbix",
+    "text": "...",
+    "tags": {}
+  },
+  "filter_pre_prod": {
+    "status": "1",
+    "severity": "Critical",
+    "ip": "1.1.1.1",
+    "hostname": "host2",
+    "create_time": 0,
+    "from": "zabbix",
+    "text": "...",
+    "tags": {}
+  },
+  "filter_admin_status": {
+    "status": "1",
+    "severity": "Critical",
+    "ip": "1.1.1.1",
+    "hostname": "host2",
+    "create_time": 0,
+    "from": "zabbix",
+    "text": "...",
+    "tags": {
+      "class": "HW Status",
+      "detail": "DOM Power not good",
+      "variable": "Ethernet1/27 Lane 3"
+    }
+  },
+  "filter_LB_cert_alert": [
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "dbx-entlb-001",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "/Common/ebayariba.corp.ebay.com-2020.crt",
+        "detail": "Certificate about to expire",
+        "variable": "Ethernet1/27 Lane 3"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "dbx-entlb-002",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "/Common/ebayariba.corp.ebay.com-2020.crt",
+        "detail": "Certificate about to expire",
+        "variable": "Ethernet1/27 Lane 3"
+      }
+    },
+    {
+      "status": "1",
+      "severity": "Critical",
+      "ip": "1.1.1.1",
+      "hostname": "dbx-entlb-002",
+      "create_time": 0,
+      "from": "zabbix",
+      "text": "...",
+      "tags": {
+        "class": "Mgmt",
+        "detail": "Device Reboot",
+        "variable": "Ethernet1/27 Lane 3"
+      }
+    }
+  ]
+}

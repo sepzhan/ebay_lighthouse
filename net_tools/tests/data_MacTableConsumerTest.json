@@ -1,0 +1,36 @@
+{
+  "interface_bases": [
+    {
+      "device_name": "host0",
+      "name": "e0/0",
+      "layer": "L2",
+      "mac_addr": "1A:1A:1A:1A:1A:1A",
+      "description": "xxxx",
+      "update_flag": "1"
+    },
+    {
+      "device_name": "host0",
+      "name": "e0/1",
+      "layer": "L2",
+      "mac_addr": "1B:1B:1B:1B:1B:1B",
+      "description": "yyyy",
+      "update_flag": "1"
+    }
+  ],
+  "endpoints": [
+    {
+      "device_name": "host0",
+      "interface_name": "e0/0",
+      "mac_addr": "XXXX",
+      "vlan": "160",
+      "update_flag": 1
+    },
+    {
+      "device_name": "host0",
+      "interface_name": "e0/1",
+      "mac_addr": "YYYY",
+      "vlan": "10",
+      "update_flag": 1
+    }
+  ]
+}

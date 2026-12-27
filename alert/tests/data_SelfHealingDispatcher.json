@@ -1,0 +1,14 @@
+{
+  "create_time": 0,
+  "from": "zabbix",
+  "hostname": "host1",
+  "ip": "1.1.1.1",
+  "severity": "Critical",
+  "status": "1",
+  "tags": {
+    "trap": "true",
+    "class": "a",
+    "detail": "1"
+  },
+  "text": "..."
+}

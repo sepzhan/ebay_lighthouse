@@ -1,0 +1,98 @@
+{
+  "preparation": [
+    {
+      "device_name": "device_name0",
+      "name": "name0",
+      "description": "description0",
+      "location": "location0",
+      "module": "module",
+      "type": "physical",
+      "layer": "L3",
+      "l2_type": "access",
+      "speed": "speed0",
+      "duplex": "duplex0",
+      "ad_status": true,
+      "op_status": true,
+      "vlan_list": "vlan_list0",
+      "mac_addr": "mac_addr0",
+      "is_expired": false,
+      "update_flag": 1,
+      "last_updated": "2021-05-31 07:14:08.557358"
+    },
+    {
+      "device_name": "device_name1",
+      "name": "name1",
+      "description": "description1",
+      "location": "location1",
+      "module": "module",
+      "type": "physical",
+      "layer": "L3",
+      "l2_type": "access",
+      "speed": "speed1",
+      "duplex": "duplex1",
+      "ad_status": true,
+      "op_status": true,
+      "vlan_list": "vlan_list1",
+      "mac_addr": "mac_addr1",
+      "is_expired": false,
+      "update_flag": 1,
+      "last_updated": "2021-05-31 07:14:08.557358",
+      "is_maintain": false,
+      "cr_number": "CRQ000000440121"
+    }
+  ],
+  "filter": {
+    "name": {
+      "exact": "name0",
+      "in": "name0,name01",
+      "contains": "name",
+      "icontains": "name"
+    },
+    "location": {
+      "exact": "location0",
+      "in": "location0,location1",
+      "contains": "location",
+      "icontains": "location"
+    },
+    "device_name": {
+      "exact": "device_name0",
+      "in": "device_name0,device_name2",
+      "contains": "device_name",
+      "icontains": "device_name"
+    },
+    "description": {
+      "exact": "description0",
+      "in": "description0,description2",
+      "contains": "description",
+      "icontains": "description"
+    },
+    "ad_status": {
+      "exact": "True"
+    },
+    "op_status": {
+      "exact": "True"
+    },
+    "type": {
+      "exact": "physical"
+    },
+    "layer": {
+      "exact": "L2"
+    },
+    "l2_type": {
+      "exact": "access"
+    },
+    "is_maintain": {
+      "exact": "False"
+    },
+    "cr_number": {
+      "exact": "CRQ000000440121",
+      "in": "CRQ000000440121",
+      "contains": "CRQ000000",
+      "icontains": "CRQ000000"
+    },
+    "id": {
+      "exact": "1",
+      "in": "1,2"
+    }
+  }
+}

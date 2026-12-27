@@ -1,0 +1,48 @@
+[
+  {
+    "create_time": 0,
+    "from": "zabbix",
+    "hostname": "host1",
+    "ip": "1.1.1.1",
+    "severity": "Critical",
+    "status": "1",
+    "tags": {
+      "trap": "true",
+      "class": "test",
+      "detail": "netsec",
+      "netsec_console": "true"
+    },
+    "text": "this is a test"
+  },
+  {
+    "create_time": 0,
+    "from": "zabbix",
+    "hostname": "host2",
+    "ip": "2.2.2.2",
+    "severity": "Critical",
+    "status": "1",
+    "tags": {
+      "trap": "true",
+      "class": "test",
+      "detail": "other",
+      "netops": "true"
+    },
+    "text": "this is a test"
+  },
+  {
+    "create_time": 0,
+    "from": "zabbix",
+    "hostname": "host3",
+    "ip": "3.3.3.3",
+    "severity": "Critical",
+    "status": "1",
+    "tags": {
+      "trap": "true",
+      "class": "test",
+      "detail": "devops",
+      "netsec_console": "true",
+      "devops_console": "true"
+    },
+    "text": "this is a test"
+  }
+]

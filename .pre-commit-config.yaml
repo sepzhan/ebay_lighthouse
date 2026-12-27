@@ -1,0 +1,35 @@
+repos:
+  - repo: https://github.com/PyCQA/isort
+    rev: 5.12.0
+    hooks:
+      - id: isort
+        args: ["--profile", "black"]
+  - repo: local
+    hooks:
+      - id: pylint
+        name: pylint
+        entry: ./venv/bin/pylint
+        language: system
+        types: [ python ]
+  - repo: local
+    hooks:
+      - id: mypy
+        name: mypy
+        entry: ./venv/bin/mypy
+        language: system
+        types: [ python ]
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.1.0
+    hooks:
+      - id: check-docstring-first
+      - id: check-added-large-files
+        exclude: \.(geojson)$
+      - id: debug-statements
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+        args: ["--markdown-linebreak-ext=md"]
+  - repo: https://github.com/psf/black
+    rev: 22.8.0
+    hooks:
+      - id: black
+        language_version: python3.10

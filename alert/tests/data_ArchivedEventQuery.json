@@ -1,0 +1,93 @@
+{
+  "filter": {
+    "id": {
+      "exact": "1",
+      "in": "1,2"
+    },
+    "network_code": {
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "hostname": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "device_status": {
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "console": {
+      "exact": "netops",
+      "in": "netops,netsec_console"
+    },
+    "alert_source": {
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "brief": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx"
+    },
+    "first_alert_time": {
+      "gte": "2020-11-11 00:00:00+00:00",
+      "lte": "2020-11-11 00:00:00+00:00"
+    },
+    "last_alert_time": {
+      "gte": "2020-11-11 00:00:00+00:00",
+      "lte": "2020-11-11 00:00:00+00:00"
+    },
+    "severity": {
+      "exact": "minor",
+      "in": "minor,warning"
+    },
+    "recovered": {
+      "exact": "yes",
+      "in": "yes,no"
+    },
+    "message": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx"
+    },
+    "operation_status": {
+      "exact": "unack",
+      "in": "unack,acked"
+    },
+    "flow_result_status": {
+      "exact": "no_result",
+      "in": "no_result,error"
+    },
+    "last_operator": {
+      "exact": "xx",
+      "in": "xx,xxx"
+    },
+    "ack_time_cost": {
+      "gte": "0",
+      "lte": "0"
+    },
+    "respond_time_cost": {
+      "gte": "0",
+      "lte": "0"
+    },
+    "troubleshooting_time_cost": {
+      "gte": "0",
+      "lte": "0"
+    },
+    "rcd_time_cost": {
+      "gte": "0",
+      "lte": "0"
+    },
+    "incident_ticket_no": {
+      "contains": "xx",
+      "icontains": "xx",
+      "exact": "xx"
+    },
+    "tags__id": {
+      "exact": "1",
+      "in": "1,2"
+    }
+  }
+}
